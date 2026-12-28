@@ -85,7 +85,7 @@ source_urls = [
 "http://mg.cttv.vip",
 "https://pub.tgyes.eu.org/555.txt",
 "https://pub.tgyes.eu.org/444.txt",
-"https://ghfile.geekertao.top/"https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
+"https://raw.githubusercontent.com/TianmuTNT/iptv/main/iptv.txt",
 "https://cnb.cool/ms511/PG/-/git/raw/main/sub/live.txt",
 "https://ds65.tv1288.xyz",
 "https://live.hacks.tools/tv/iptv4.txt",
