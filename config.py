@@ -3,7 +3,7 @@
 ip_version_priority = "ipv4"
 # 直播源URL列表：代码合并两份原始配置，移除空字符串，去除完全重复，链接文本完全保留原始
 source_urls = [
-    "https://m3u.ibert.me/fmml_ipv6.m3u",
+"https://m3u.ibert.me/fmml_ipv6.m3u",
 "https://live.zbds.org/tv/iptv6.m3u",
 "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
 "https://zbds.org/tv/iptv4.m3u",
@@ -43,7 +43,7 @@ source_urls = [
 "https://raw.githubusercontent.com/alantang1977/tvboxlive/main/tv/pllive.txt",
 "https://raw.githubusercontent.com/tianze889/tvds/refs/heads/main/fyzb.txt",
 "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
-"https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb
+"https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb",
 "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u",
 "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
 "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u",
