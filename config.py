@@ -64,7 +64,7 @@ source_urls = [
 "https://raw.githubusercontent.com/yoursmile66/TVBox/main/live.txt",
 "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
 #shturl.cc/r12Q4ki6gsVdxQelnnhD8z1GBLjlA307YWNjHxpmNHwfYmhnX2zHwxK3mk1uDFYJy8eWSpPQxn
-"https://wget.la/"https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
+"https://wget.la/https://github.com/Kimentanm/aptv/raw/master/m3u/iptv.m3u",
 "https://tvv.tw/github.com/alantang1977/X/raw/main/live/live_ipv4.m3u",
 #http://103.236.75.89:588/psy.m3u",
 "http://4gtv.cnlive.club/4gtv.m3u",
