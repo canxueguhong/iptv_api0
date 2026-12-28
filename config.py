@@ -96,7 +96,7 @@ source_urls = [
 "https://gitee.com/szwxk/watch-television/raw/master/wxk.m3u",
 "https://raw.githubusercontent.com/zhaiyaa/iptv-api/refs/heads/master/output/ipv4/result.m3u",
 #shturl.cc/38QG79OZa9KhVSfxp2
-http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+"http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
 "https://gitee.com/king12985/tv/raw/master/lives/20180818.txt",
 "https://gitee.com/king12985/tv/raw/master/lives/zhizhu/20180818china.txt",
 "https://iptv-org.github.io/iptv/index.m3u",
