@@ -115,7 +115,7 @@ source_urls = [
 #http://rihou.cc:567/gggg.nzk
 "https://gh-proxy.com/raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u",
 "https://raw.githubusercontent.com/kakaxi-1/IPTV/main/ipv4.txt",
-http://iptv.4666888.xyz/FYTV.txt",
+"http://iptv.4666888.xyz/FYTV.txt",
 "https://www.kaniptv.cc.cd/abc123",
 "https://raw.githubusercontent.com/Lei9008/iptv_api_1/main/self_use/IPTV2_speed_test/output/live_ipv4_source_sorted.m3u",
 "https://raw.githubusercontent.com/fuxinyi0505/Ku9-IPTV-source/refs/heads/main/Ku9-IPTV-source.txt",
