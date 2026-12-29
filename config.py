@@ -220,9 +220,7 @@ url_blacklist = [
 ]
 # 公告信息（原始真实链接，无篡改）
 announcements = [
-    {
-        "channel": "更新日期"
-    }
+    
 ]
 # EPG（电子节目指南）URL列表
 epg_urls = [
