@@ -43,7 +43,7 @@ source_urls = [
 "https://raw.githubusercontent.com/alantang1977/tvboxlive/main/tv/pllive.txt",
 "https://raw.githubusercontent.com/tianze889/tvds/refs/heads/main/fyzb.txt",
 "https://raw.githubusercontent.com/YueChan/Live/main/GNTV.m3u",
-"https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb
+"https://raw.githubusercontent.com/ljlfct01/ljlfct01.github.io/refs/heads/main/zb",
 "https://raw.githubusercontent.com/zilong7728/Collect-IPTV/refs/heads/main/best_sorted.m3u",
 "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
 "https://raw.githubusercontent.com/iptv-org/iptv/gh-pages/countries/cn.m3u",
