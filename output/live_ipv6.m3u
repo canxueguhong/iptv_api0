@@ -234,11 +234,7 @@ http://[2409:8087:1:20:20::2c]/otttv.bj.chinamobile.com/PLTV/88888888/224/322122
 #EXTINF:-1 tvg-id="3" tvg-name="CETV-2" tvg-logo="./pic/logosCETV-2.png" group-title="📺央视频道",CETV-2
 http://[2409:8087:1a0b:df::4013]:80/ottrrs.hl.chinamobile.com/TVOD/88888888/224/3221226425/index.m3u8$IPV6•线路3
 #EXTINF:-1 tvg-id="4" tvg-name="CETV-2" tvg-logo="./pic/logosCETV-2.png" group-title="📺央视频道",CETV-2
-http://[2409:8087:5e00:24::1e]:6060/000000001000/5000000011000031126/index.m3u8?channel-id=bestzb&Contentid=5000000011000031126&livemode=1&stbId=3$IPV6•线路4
-#EXTINF:-1 tvg-id="5" tvg-name="CETV-2" tvg-logo="./pic/logosCETV-2.png" group-title="📺央视频道",CETV-2
-http://[2409:8087:3c02:21:0:1:0:100a]:6410/shandong_cabletv.live.zte.com////CHANNEL00000077/index.m3u8?IASHttpSessionId=$IPV6•线路5
-#EXTINF:-1 tvg-id="6" tvg-name="CETV-2" tvg-logo="./pic/logosCETV-2.png" group-title="📺央视频道",CETV-2
-http://[2409:8087:1a0b:df::4013]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8$IPV6•线路6
+http://[2409:8087:1a0b:df::4013]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8$IPV6•线路4
 #EXTINF:-1 tvg-id="1" tvg-name="CETV-3" tvg-logo="./pic/logosCETV-3.png" group-title="📺央视频道",CETV-3
 http://[2409:8087:8:21::18]:6610/otttv.bj.chinamobile.com/PLTV/88888888/224/3221226577/1.m3u8?GuardEncType=2&accountinfo=%7E%7EV2.0%7EhE2Z89HKgsQOlN9opVn1iw%7E_eNUbgU9sJGUcVVduOMKhafLvQUgE_zlz_7pvDimJNN03yUnk4zBVk1bynPPL3hZ%2CEND$IPV6•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="CETV-3" tvg-logo="./pic/logosCETV-3.png" group-title="📺央视频道",CETV-3
